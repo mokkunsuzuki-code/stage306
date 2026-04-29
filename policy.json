@@ -1,0 +1,8 @@
+{
+  "policy_id": "remeda-policy-engine-v1",
+  "min_trust_score": 0.85,
+  "require_identity": true,
+  "require_timestamp": true,
+  "on_upstream_error": "reject",
+  "min_confidence": "medium"
+}

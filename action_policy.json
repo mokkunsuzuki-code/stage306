@@ -1,0 +1,11 @@
+{
+  "policy_id": "remeda-action-gate-v1",
+  "stage": 306,
+  "rules": {
+    "accept": "allow",
+    "pending": "warn",
+    "reject": "block",
+    "error": "block"
+  },
+  "fail_closed": true
+}
